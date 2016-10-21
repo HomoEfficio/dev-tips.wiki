@@ -1,13 +1,13 @@
-## DTO(Data Transfer Object)란?
+# DTO(Data Transfer Object)란?
 DTO는 클라이언트 요청에 포함된 데이터를 담아 서버 측에 전달하고, 또 서버 측의 결과 데이터를 담아 클라이언트에 전달하는 역할을 한다. 이름 그대로의 설명만으로는 뭔가 허전하고 존재 의의를 알기가 좀 어려운데, 아래의 그림을 보면 좀 더 와닿는 점이 있다.
 
-<img class="center" src="http://cfile25.uf.tistory.com/image/210EBB3C523001D029D7DD">
+![](http://cfile25.uf.tistory.com/image/210EBB3C523001D029D7DD)
 출처: http://netframework.tistory.com/entry/16-Model-%EA%B8%B0%EC%88%A0-%EC%A0%95%EB%A6%AC-%EB%B0%8F-%EB%B9%84%EA%B5%90
 
 >DTO는 Domain Object에서 
 >- View 관련 로직을 제거해서 Domain Object가 도메인 로직에 대한 책임만 가지도록 한다. 
 
-## Validation
+# Validation
 
 클라이언트가 보낸 정보는 서버 단으로 넘어오면서 DTO에 담겨지게 된다. 이 단계에서 DTO에 반드시 넘겨져야 할 필수 정보가 누락되어 넘어온다면 오류가 발생하는데, 이 오류를 클라이언트의 잘못으로 처리할 것이냐 서버의 잘못으로 할 것이냐의 갈림길에 놓이게 된다.
 
@@ -52,7 +52,7 @@ public class ProductController {
 
 물론 `@NotNull` 외에도 다양한 Validation 조건이 존재한다.(http://beanvalidation.org/ 참고)
 
-## 정리
+# 정리
 
 >1. DTO는 Domain Object를 순수하게 도메인 로직만을 담당하는 객체로 살아갈 수 있게 해준다.
 >
