@@ -256,3 +256,4 @@ public class GlobalExceptionHandler {
 Client에게는 `400` Bad Request 코드만 반환하고, Error log에 아래와 같이 간단하게 남길 수 있다.
 
 ![](http://i.imgur.com/OTPCxD6.png)
+![](https://goo.gl/V7SxxH)
